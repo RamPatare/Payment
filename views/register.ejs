@@ -1,0 +1,15 @@
+<%- include('menu.ejs') %>
+<div class="container">
+  <h1>Register Page</h1>
+  <form action="/registerAction" method="post">
+    <input type="text" id="name" name="name" placeholder="username" /><br />
+    <input type="text" id="email" name="email" placeholder="Email" /><br />
+    <input
+      type="password"
+      id="pass"
+      name="password"
+      placeholder="password"
+    /><br />
+    <button type="submit">Submit</button>
+  </form>
+</div>
